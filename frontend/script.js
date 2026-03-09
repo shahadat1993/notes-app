@@ -1,4 +1,5 @@
-const apiUrl = 'http://localhost:8000/api/notes';
+// const apiUrl = 'http://localhost:8000/api/notes';
+const apiUrl = 'https://notes-app-4ghs.onrender.com/api/notes';
 
 const noteForm = document.getElementById('noteForm');
 const noteId = document.getElementById('noteId');
